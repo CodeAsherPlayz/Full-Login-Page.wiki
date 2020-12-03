@@ -1,1 +1,1 @@
-Thank you for your patience. We are delighted to inform you that we will be rolling out v2.0-beta on 5 December 2020, 3 p.m. SGT. 
+Thank you for your patience. We are delighted to inform you that we will be rolling out v1.0-beta on 5 December 2020, 3 p.m. SGT. 
