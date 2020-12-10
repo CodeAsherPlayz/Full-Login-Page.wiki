@@ -1,1 +1,1 @@
-Thank you for your patience. We are delighted to inform you that have released v1.0-beta. 
+Thank you for your patience. We are delighted to inform you that have released v1.0.
