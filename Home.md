@@ -4,7 +4,7 @@
 
 **Owner:** @CodeAsherPlayz
 
-**Latest Version:** v1.0.
+**Latest Version:** v2.0.
 
 ***
 
